@@ -6,7 +6,8 @@
 
 # helse-arbeidsgiver-felles-backend
 
-Dette er et repo som brukes av applikasjonene til team HelseArbeidsgiver. 
+Deprecated - ikke bruk. Legacy felleskode for prosjekter i Team HelseArbeidsgiver. 
+Per nå er det kun spberegning som har avhengighet inn. 
 
 # Henvendelser
 

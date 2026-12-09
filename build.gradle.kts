@@ -4,11 +4,11 @@ import java.time.ZoneId
 import java.util.Date
 import java.util.TimeZone
 
-val kotlinVersion = "1.5.30"
+val kotlinVersion = "1.8.20"
 val logbackVersion = "1.2.1"
 val logbackContribVersion = "0.1.5"
-val coroutinesVersion = "1.5.1"
-val jacksonVersion = "2.11.2"
+val coroutinesVersion = "1.7.3"
+val jacksonVersion = "2.18.8"
 val hikariVersion = "3.3.1"
 val vaultJdbcVersion = "1.3.7"
 val junitJupiterVersion = "5.5.0-RC2"
@@ -28,7 +28,7 @@ version = "${dateFormat.format(Date())}-$gitHash"
 // -- Versjonering
 
 plugins {
-    kotlin("jvm") version "1.5.30"
+    kotlin("jvm") version "1.8.20"
     id("org.sonarqube") version "3.3"
     id("com.github.ben-manes.versions") version "0.27.0"
     id("maven-publish")
@@ -77,7 +77,7 @@ buildscript {
 
 dependencies {
     // Snyk fikses
-    implementation("org.apache.httpcomponents:httpclient:4.5.13") // overstyrer transiente 4.5.6 gjennom ktor-client-apache
+    implementation("org.apache.httpcomponents:httpclient:4.5.14") // overstyrer transiente 4.5.6 gjennom ktor-client-apache
     implementation("commons-codec:commons-codec:1.13") // overstyrer transiente 1.10
     implementation("net.minidev:json-smart:2.4.7") // overstyrer transiente 2.4.2
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:$coroutinesVersion")
@@ -101,7 +101,7 @@ dependencies {
     implementation("io.prometheus:simpleclient_common:$prometheusVersion")
     implementation("com.zaxxer:HikariCP:$hikariVersion")
     implementation("no.nav:vault-jdbc:$vaultJdbcVersion")
-    implementation("org.postgresql:postgresql:42.2.13")
+    implementation("org.postgresql:postgresql:42.7.2")
     implementation("com.nimbusds:nimbus-jose-jwt:8.21.1")
     implementation("no.nav.security:token-client-core:1.3.7")
     implementation("com.expediagroup:graphql-kotlin-ktor-client:$graphQLKotlinVersion") {
